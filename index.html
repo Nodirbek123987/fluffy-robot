@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Header Gitpod style</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    
+    <!-- Logo -->
+    <div class="logo">
+      <img src="asd.png" alt="Gitpod">
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+      <a href="#">Features</a>
+      <a href="#">Pricing</a>
+      <a href="#">Blog</a>
+      <a href="#">Docs</a>
+      <a href="#">Changelog</a>
+      <a href="#">We’re hiring</a>
+    </nav>
+
+    <!-- Button -->
+    <div class="auth">
+      <button class="login-btn">Login</button>
+    </div>
+
+  </div>
+</header>
+<section class="hero">
+  <div class="hero-container">
+
+    <!-- Left content -->
+    <div class="hero-text">
+      <h1>
+        Always<br />
+        Ready to Code.
+      </h1>
+
+      <p>
+        Spin up fresh, automated dev environments
+        for each task, in the cloud, in seconds.
+      </p>
+
+      <div class="hero-actions">
+        <button class="try-btn">Try Now</button>
+        <span class="hero-note">
+          Open a workspace.<br />
+          Start from any Git context.
+        </span>
+      </div>
+
+      <div class="hero-icons">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968853.png" alt="">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733553.png" alt="">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968705.png" alt="">
+      </div>
+    </div>
+
+    <!-- Right image -->
+    <div class="hero-image">
+      <img src="6fd9238e9004ee5803a8f8b8de149f740dae1e8c.jpg" alt="Hero image">
+    </div>
+
+  </div>
+</section>
+<section class="workflow">
+  <div class="workflow-container">
+
+    <!-- Top text -->
+    <h2 class="workflow-title">
+      Select project,<br>
+      <span>check dependencies, checkout branch, view readme.txt, install tools, run build, run test;</span><br>
+      start coding.
+    </h2>
+
+    <!-- Bottom content -->
+    <div class="workflow-content">
+
+      <!-- Left text -->
+      <div class="workflow-text">
+        <h3>Think CI/CD for dev environments</h3>
+        <p>
+          We invent prebuilds so application code, configuration and
+          infrastructure can all be stored as machine-executable code
+          in your git repositories and applied to dev environments
+          automatically and continuously.
+        </p>
+
+        <div class="workflow-buttons">
+          <button class="btn-orange">More on prebuilds</button>
+          <button class="btn-light">Documentation</button>
+        </div>
+      </div>
+
+      <!-- Right terminal -->
+      <div class="terminal">
+<pre><code>
+Compiling surf v1.0.3
+Compiling libunicode v0.2
+Compiling utf v2.2.0
+Compiling git2 v0.13.17
+Compiling shadow-rs v0.5.24
+Compiling nu v0.28.0
+Installing /workspace/.cargo/bin/nu
+Finished dev target(s) in 12m 38s
+
+exit
+This task ran as a workspace prebuild
+Well done on saving 12 minutes
+
+gitpod /workspace $
+</code></pre>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section class="remote-first">
+  <div class="container-small">
+    <h2 class="section-title">Remote-first. Secure by design.</h2>
+    <div class="placeholder-box">
+        <img src="393719b949bf56a866743956a405de78d096caa3.jpg" alt="">
+      </div>
+    <p class="section-desc">
+      You no longer need an over-powered laptop to code, Gitpod works just as 
+      smoothly on a Chromebook or iPad. All you need is a browser. Gitpod centralizes 
+      all source code and never stores it on insecure machines and networks.
+    </p>
+    <div class="extension-buttons">
+      <button class="ext-btn"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Google_Chrome_icon_%28February_2022%29.svg" alt=""> Chrome Extension</button>
+      <button class="ext-btn"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a0/Firefox_logo%2C_2019.svg" alt=""> Firefox Extension</button>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <div class="container">
+    <h2 class="section-title">Used by 400,000+ developers.</h2>
+    
+    <div class="testimonials-grid">
+      <div class="test-card">
+        <p>"Gitpod is incredibly cool. In my opinion, this is a big step in open source software contribution. I'm excited to see where we go from here."</p>
+        <div class="user-info">
+          <div class="avatar"></div>
+          <div>
+            <strong>Ben Halpern</strong><br>
+            <span>Creator and Defender @forem and @ThePracticalDev</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="test-card">
+        <p>"Let's say we were overwhelmed from smooth Gitpod experience: creation & own Docker image for workspace on-the-fly. Plus, installing VS Code extensions from the store and lifecycle scripts! That blew my mind entirely and that is hard! ;)"</p>
+        <div class="user-info">
+          <div class="avatar"></div>
+          <div>
+            <strong>Michael Friedrich</strong><br>
+            <span>Developer Evangelist @GitLab</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="test-card">
+        <p>"Look at any PR (pull request) in a full coding environment where you can edit, build, and test the PR code by just prepending 'gitpod.io/#' to the PR URL. Super useful for reviewing/testing stuff without having to check it out locally!"</p>
+        <div class="user-info">
+          <div class="avatar"></div>
+          <div>
+            <strong>Julius Volz</strong><br>
+            <span>Creator @PrometheusIO</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="partners-logos">
+      <span>GitLab</span>
+      <span>FreeCodeCamp</span>
+      <span>D-WAVE</span>
+      <span>Google</span>
+      <span>Amazon</span>
+      <span>Facebook</span>
+      <span>Uber</span>
+      <span>OpenAI</span>
+      <span>Intel</span>
+      <span>THEIA</span>
+      <span>Code</span>
+    </div>
+  </div>
+</section>
+<section class="get-started">
+  <div class="container">
+    <h2 class="section-title">Get started now</h2>
+    
+    <div class="started-grid">
+      <div class="started-card">
+        <h3>Connect Git repository</h3>
+        <p>Select a Git provider to start with an existing project from any Git context.</p>
+        
+        <div class="git-buttons">
+          <button class="btn-git gitlab">Continue with GitLab</button>
+          <button class="btn-git github">Continue with GitHub</button>
+          <button class="btn-git bitbucket">Continue with Bitbucket</button>
+        </div>
+        
+        <p class="prefix-text">
+          Or prefix any GitLab, GitHub or Bitbucket URL with 
+          <span class="highlight">gitpod.io/#</span>
+        </p>
+      </div>
+
+      <div class="started-card">
+        <h3>Launch an example workspace</h3>
+        <p>Dive into one of our example workspaces</p>
+        
+        <div class="example-list">
+          <div class="example-item">
+            <span>Node or TypeScript</span>
+            <button class="launch-btn">Launch workspace</button>
+          </div>
+          <div class="example-item">
+            <span>Python</span>
+            <button class="launch-btn">Launch workspace</button>
+          </div>
+          <div class="example-item">
+            <span>Go</span>
+            <button class="launch-btn">Launch workspace</button>
+          </div>
+          <div class="example-item">
+            <span>Rust</span>
+            <button class="launch-btn">Launch workspace</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <h4>Gitpod</h4>
+      <a href="#">Home</a>
+      <a href="#">Features</a>
+      <a href="#">Pricing</a>
+    </div>
+    <div class="footer-col">
+      <h4>Developer</h4>
+      <a href="#">Getting started</a>
+      <a href="#">Screencasts</a>
+      <a href="#">Blog</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#">About</a>
+      <a href="#">Careers</a>
+      <a href="#">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <a href="#">Imprint</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© Copyright 2025 Gitpod</p>
+  </div>
+</footer>
+</body>
+</html>
